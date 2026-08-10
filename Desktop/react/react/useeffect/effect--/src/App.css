@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 40px 36px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  width: 420px;
+  text-align: center;
+}
+
+.emoji {
+  font-size: 48px;
+  margin-bottom: 8px;
+}
+
+.card h1 {
+  font-size: 22px;
+  color: #2b2d42;
+  margin-bottom: 20px;
+}
+
+.joke-text {
+  font-size: 17px;
+  color: #333;
+  line-height: 1.7;
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 8px;
+}
+
+.joke-text.loading {
+  color: #999;
+  font-style: italic;
+}
+
+.new-joke-btn {
+  margin-top: 12px;
+  background: #764ba2;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.new-joke-btn:hover {
+  background: #5f3d85;
+  transform: translateY(-2px);
+}
+
+.new-joke-btn:active {
+  transform: translateY(0);
+}
